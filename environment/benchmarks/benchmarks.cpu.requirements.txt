@@ -19,7 +19,7 @@ debugpy==1.4.1
 decorator==5.0.9
 defusedxml==0.7.1
 entrypoints==0.3
-filelock==3.0.12
+filelock==4.3.0
 flatbuffers==1.12
 gast==0.4.0
 gensim==4.1.2
